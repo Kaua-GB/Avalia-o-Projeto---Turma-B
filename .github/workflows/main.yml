@@ -65,7 +65,7 @@ jobs:
       - name: Deploy na ec2
         uses: appleboy/ssh-action@v1.0.3
         with:
-          host: 98.90.40.29
+          host: 44.214.245.55
           username: ubuntu
           key: ${{ secrets.CHAVE }}
           script: |
